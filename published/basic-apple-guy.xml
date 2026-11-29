@@ -4,7 +4,15 @@
     <title>Basic Apple Guy</title>
     <link>https://basicappleguy.com/</link>
     <description>Latest posts from Basic Apple Guy.</description>
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Across Canada</title>
+      <link>https://basicappleguy.com/basicappleblog/across-canada</link>
+      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/across-canada</guid>
+      <description>Introducing Across Canada: 29,043 km. 1,154 landmarks. 10 provinces. 3 territories. 1 epic journey.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1795972934053-D9MZVAGQUEDDF356HDK7/AcrossCanada1x1+2.png/" medium="image" />
+    </item>
     <item>
       <title>BasicClips</title>
       <link>https://basicappleguy.com/basicappleblog/basicclips</link>
@@ -196,14 +204,6 @@
       <description>A collection of 16 retro-inspired wallpapers for Mac, iPad, and iPhone.</description>
       <pubDate>Fri, 10 Apr 2026 00:00:00 GMT</pubDate>
       <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1775873114776-4AJIXRNIS5EYK73664G3/SoundWave3x2+3.png/" medium="image" />
-    </item>
-    <item>
-      <title>Apple Turns 50</title>
-      <link>https://basicappleguy.com/basicappleblog/apple-turns-50</link>
-      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/apple-turns-50</guid>
-      <description>As Apple celebrates its 50th anniversary, I wanted to reflect on the role it’s played in my life over the years.</description>
-      <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
-      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1774900146306-MPY5YGG4VJ913QBR77V1/Apple503x2.png/" medium="image" />
     </item>
   </channel>
 </rss>
