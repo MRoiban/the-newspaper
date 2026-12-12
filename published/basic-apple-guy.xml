@@ -4,7 +4,15 @@
     <title>Basic Apple Guy</title>
     <link>https://basicappleguy.com/</link>
     <description>Latest posts from Basic Apple Guy.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Roman Space Telescope</title>
+      <link>https://basicappleguy.com/basicappleblog/roman-space-wallpapers</link>
+      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/roman-space-wallpapers</guid>
+      <description>A collection of some of the first images from the Nancy Grace Roman Space Telescope for your Apple devices.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1797088565636-EPOGK9JJNQMMS5R7SNMF/Carina3x2.png/" medium="image" />
+    </item>
     <item>
       <title>Across Canada</title>
       <link>https://basicappleguy.com/basicappleblog/across-canada</link>
@@ -196,14 +204,6 @@
       <description>basicappleguy.com turns six years old today, launching on this day back on April 21, 2020.</description>
       <pubDate>Tue, 21 Apr 2026 00:00:00 GMT</pubDate>
       <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1776707297236-FOCI36BUC67ZV0WIN30I/6+3.png/" medium="image" />
-    </item>
-    <item>
-      <title>Sound.wav</title>
-      <link>https://basicappleguy.com/basicappleblog/soundwav</link>
-      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/soundwav</guid>
-      <description>A collection of 16 retro-inspired wallpapers for Mac, iPad, and iPhone.</description>
-      <pubDate>Fri, 10 Apr 2026 00:00:00 GMT</pubDate>
-      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1775873114776-4AJIXRNIS5EYK73664G3/SoundWave3x2+3.png/" medium="image" />
     </item>
   </channel>
 </rss>
