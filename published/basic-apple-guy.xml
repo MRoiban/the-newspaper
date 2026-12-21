@@ -4,7 +4,15 @@
     <title>Basic Apple Guy</title>
     <link>https://basicappleguy.com/</link>
     <description>Latest posts from Basic Apple Guy.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Progress Report</title>
+      <link>https://basicappleguy.com/basicappleblog/progress-report</link>
+      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/progress-report</guid>
+      <description>A year-end update on why things have been quieter around here.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1797820036031-OUOM73HANSYJTZ7WN1QW/Untitled+2+2.png/" medium="image" />
+    </item>
     <item>
       <title>Roman Space Telescope</title>
       <link>https://basicappleguy.com/basicappleblog/roman-space-wallpapers</link>
@@ -196,14 +204,6 @@
       <description>A basic review of the 2026 MacBook Neo.</description>
       <pubDate>Wed, 22 Apr 2026 00:00:00 GMT</pubDate>
       <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1776536659395-CA4BWS85WWR7PCTJEJ65/Neo3x2.png/" medium="image" />
-    </item>
-    <item>
-      <title>VI</title>
-      <link>https://basicappleguy.com/basicappleblog/vi</link>
-      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/vi</guid>
-      <description>basicappleguy.com turns six years old today, launching on this day back on April 21, 2020.</description>
-      <pubDate>Tue, 21 Apr 2026 00:00:00 GMT</pubDate>
-      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1776707297236-FOCI36BUC67ZV0WIN30I/6+3.png/" medium="image" />
     </item>
   </channel>
 </rss>
