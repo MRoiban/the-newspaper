@@ -4,7 +4,15 @@
     <title>Basic Apple Guy</title>
     <link>https://basicappleguy.com/</link>
     <description>Latest posts from Basic Apple Guy.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>2026 Apple Product Tier List</title>
+      <link>https://basicappleguy.com/basicappleblog/2026-apple-product-tier-list</link>
+      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/2026-apple-product-tier-list</guid>
+      <description>The annual Apple Product Tier List is here, where I rank everything Apple released in 2026 and we all have big feelings about it.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1798313208706-RMHXLBSEQ1UAU95PI1CE/TierList3x2.png/" medium="image" />
+    </item>
     <item>
       <title>Progress Report</title>
       <link>https://basicappleguy.com/basicappleblog/progress-report</link>
@@ -196,14 +204,6 @@
       <description>Say hello to a collection of Lil Fin merch, featuring stickers, shirts, hoodies, and headwear.</description>
       <pubDate>Wed, 29 Apr 2026 00:00:00 GMT</pubDate>
       <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1777501246799-NYL6NZCNWHON5JDMJ4J7/LilFin+6.png/" medium="image" />
-    </item>
-    <item>
-      <title>MacBook Neo: Review</title>
-      <link>https://basicappleguy.com/basicappleblog/macbook-neo-review</link>
-      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/macbook-neo-review</guid>
-      <description>A basic review of the 2026 MacBook Neo.</description>
-      <pubDate>Wed, 22 Apr 2026 00:00:00 GMT</pubDate>
-      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1776536659395-CA4BWS85WWR7PCTJEJ65/Neo3x2.png/" medium="image" />
     </item>
   </channel>
 </rss>
