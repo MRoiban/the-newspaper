@@ -4,7 +4,15 @@
     <title>Basic Apple Guy</title>
     <link>https://basicappleguy.com/</link>
     <description>Latest posts from Basic Apple Guy.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Rewind 2026: Article &amp;amp; Wallpapers</title>
+      <link>https://basicappleguy.com/basicappleblog/rewind-2026-article-amp-wallpapers</link>
+      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/rewind-2026-article-amp-wallpapers</guid>
+      <description>My annual rewind, a look back at my favourite three articles and wallpapers from 2026.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1798756441527-5CVB5Y9E59CF250NQBMQ/Rewind-2026-Bento-3x2_1.png/" medium="image" />
+    </item>
     <item>
       <title>2026 Apple Product Tier List</title>
       <link>https://basicappleguy.com/basicappleblog/2026-apple-product-tier-list</link>
@@ -196,14 +204,6 @@
       <description>Introducing Topographic Amoeba, a new collection of minimal wallpapers for your Mac, iPhone, and iPad that’s absolutely worth cell-ebrating.</description>
       <pubDate>Fri, 08 May 2026 00:00:00 GMT</pubDate>
       <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1778284250448-Q4GAV2SN44BN36QKMYRO/Amoeba_3x2+2.png/" medium="image" />
-    </item>
-    <item>
-      <title>Lil Fin Merch</title>
-      <link>https://basicappleguy.com/basicappleblog/lil-fin-merch</link>
-      <guid isPermaLink="true">https://basicappleguy.com/basicappleblog/lil-fin-merch</guid>
-      <description>Say hello to a collection of Lil Fin merch, featuring stickers, shirts, hoodies, and headwear.</description>
-      <pubDate>Wed, 29 Apr 2026 00:00:00 GMT</pubDate>
-      <media:content url="https://images.squarespace-cdn.com/content/v1/5e949a92e17d55230cd1d44f/1777501246799-NYL6NZCNWHON5JDMJ4J7/LilFin+6.png/" medium="image" />
     </item>
   </channel>
 </rss>
